@@ -4,7 +4,7 @@
 
 A simple GUI tool for UDP-based dos attacks using Python and Tkinter, which periodically sends packets to the specified target and records whether a response has been received within the timeout period.
 
-![title](https://github.com/user-attachments/assets/a3926aa6-49f8-41a3-9974-b0eacfd29a7a)   
+![title](https://github.com/user-attachments/assets/495d70cc-3b72-4a85-88c4-521f4990f8e8)   
 
 ## Description
 
